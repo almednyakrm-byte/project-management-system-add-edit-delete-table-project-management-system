@@ -1,0 +1,40 @@
+{
+  "project_name": "نظام إدارة المشاريعات",
+  "project_type": "project_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "مشاريع",
+    "موظفين",
+    "المهام"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_projects",
+    "list_employees",
+    "list_tasks",
+    "create_project",
+    "create_employee",
+    "create_task"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_projects",
+      "list_tasks"
+    ],
+    "admin": [
+      "index",
+      "list_projects",
+      "list_tasks",
+      "create_project",
+      "create_employee",
+      "create_task"
+    ]
+  }
+}
